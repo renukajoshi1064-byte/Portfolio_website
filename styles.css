@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Source+Code+Pro:wght@300;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Layout */
+body {
+    background: #f5f7fb;
+    color: #333;
+}
+
+.container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #0f172a;
+    color: white;
+    padding: 30px 20px;
+    position: fixed;
+}
+
+.logo {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #38bdf8;
+}
+
+.sidebar nav ul {
+    list-style: none;
+}
+
+.sidebar nav li {
+    margin: 20px 0;
+}
+
+.sidebar nav li a {
+    text-decoration: none;
+    color: #cbd5f5;
+    font-size: 1rem;
+    font-family: "Poppins", sans-serif;
+    transition: 0.3s;
+}
+
+.sidebar nav li a:hover {
+    color: #38bdf8;
+    padding-left: 6px;
+}
+
+/* Main */
+.main {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+}
+
+/* Hero Section */
+.infoContainer {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 80px;
+    gap: 50px;
+}
+
+.devInfo {
+    max-width: 520px;
+    font-family: "Poppins", sans-serif;
+    animation: fadeUp 1s ease forwards;
+}
+
+.hello {
+    font-size: 1.4rem;
+    color: #64748b;
+}
+
+.name {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.about {
+    font-size: 1.2rem;
+    color: #38bdf8;
+    margin: 10px 0;
+}
+
+.moreabout {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-top: 15px;
+    color: #475569;
+}
+
+/* Buttons */
+.button {
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 12px 26px;
+    border-radius: 30px;
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    background: #38bdf8;
+    color: #0f172a;
+    margin-right: 12px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+    color: white;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #38bdf8;
+    color: #38bdf8;
+}
+
+.btn-outline:hover {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+/* Image */
+.devPic img {
+    height: 350px;
+    width: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #38bdf8;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .infoContainer {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px;
+    }
+
+    .devPic img {
+        height: 260px;
+        width: 260px;
+    }
+}

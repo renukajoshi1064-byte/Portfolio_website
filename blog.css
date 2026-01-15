@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f5f7fb;
+}
+
+/* Layout */
+.container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #0f172a;
+    padding: 30px 20px;
+    position: fixed;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin: 22px 0;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #cbd5f5;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    color: #38bdf8;
+    padding-left: 6px;
+}
+
+/* Main */
+.main {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    padding: 50px;
+}
+
+/* Header */
+.blog-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.blog-header h1 {
+    font-size: 2.5rem;
+    color: #0f172a;
+}
+
+.blog-header p {
+    color: #64748b;
+    margin-top: 10px;
+}
+
+/* Social Links */
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: 2px solid #38bdf8;
+    color: #38bdf8;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+/* Blog Grid */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Blog Card */
+.blog-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 45px rgba(0,0,0,0.15);
+}
+
+.blog-card h3 {
+    color: #0f172a;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.blog-card p {
+    font-size: 0.9rem;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.date {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 0.8rem;
+    color: #38bdf8;
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    margin-top: 60px;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    margin: 0 8px;
+    text-decoration: none;
+    color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        width: 100%;
+        padding: 30px;
+    }
+}
